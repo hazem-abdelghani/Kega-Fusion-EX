@@ -1,4 +1,4 @@
-![Kega Fusion EX](images/KEGA_EX_logo.png)
+![Kega Fusion EX](images/KEGA_logo.png)
 # Kega Fusion EX
 
 A ready-to-run copy of **Kega Fusion v3.64** (Windows) — the Sega SG-1000 / SC-3000 / Master System / Game Gear / Mega Drive (Genesis) / Sega CD / 32X / Pico emulator by Steve Snake — repackaged as **Fusion EX**, with two drop-in wrappers and a lightly modified executable that fix the biggest annoyances on modern Windows.
@@ -21,8 +21,6 @@ No installation is needed — just extract and run `Fusion EX.exe`.
 
 Keep every `.dll` and `.ini` file **in the same folder as `Fusion EX.exe`** — that's how the wrappers get loaded.
 
-Keyboard shortcuts (save/load state, fast-forward, fullscreen toggle, render-mode switching, etc.) work out of the box — see `Readme.txt` for the full list.
-
 ---
 
 ## What was changed
@@ -39,7 +37,7 @@ Kega Fusion draws through DirectDraw, which modern Windows only emulates. [DxWra
 
 Version: **DxWrapper 1.9.8700.25**
 
-> **Important — turn VSync off.** The full-screen delay fix only works when **VSync is disabled** in Kega Fusion. This is already the default in this package — if you ever reset Fusion's settings, open the **Video** menu and make sure **VSync** is *unchecked* before switching to full screen.
+> **Important — turn VSync off.** The full-screen delay fix only works when **VSync is disabled** in Kega Fusion. Open the **Video** menu and make sure **VSync** is *unchecked* before switching to full screen.
 >
 > **Also match your desktop resolution.** Set the full-screen resolution to the same resolution Windows is using (**Video → Full Screen Resolution**). A different resolution makes Windows change the display mode, which brings back the delay when switching to full screen.
 
@@ -102,7 +100,7 @@ Full option reference: <https://github.com/samuelgr/Xidi/wiki/Configuration>
 
 `Fusion EX.exe` is a modified build of the original 3.64 executable:
 
-- **Rebranded as Fusion EX** — window title, About box, menus, and dialog/message text throughout now read "Fusion EX".
+- **Rebranded as Fusion EX** — window title, About box, menus, and dialog/message text throughout now read "Fusion EX" (or "Kega Fusion EX" where the original said "Kega Fusion"). Steve Snake's own credit line in the About box still reads plain "Fusion," unchanged.
 - **New icon** and a proper file-properties entry (right-click → Properties → Details shows Fusion EX, version, and credits).
 - **"None" added to the Render Plugin menu**, so you can turn off plugin filtering without switching render mode separately.
 - **Reorganized menus** — options are regrouped into *Emulation*, *Audio*, *Tools* and *Options* menus, with a *Recent Files* list, and the video menu has tidy *Scanlines*, *TV Mode* and *Aspect Ratio* submenus.
